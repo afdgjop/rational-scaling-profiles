@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you refer to this AI-assisted research note, please cite this repository. See README for contribution and verification disclosures."
+title: "Rational-point scaling profiles for harmonically weighted periodic sums"
+authors:
+  - family-names: "afdgjop"
+    alias: "afdgjop"
+version: "0.1.0"
+date-released: 2026-12-11
+url: "https://github.com/afdgjop/rational-scaling-profiles"
+abstract: "An AI-assisted research note containing a quantitative rational-point scaling theorem, an absolute-sine specialization, and a centered Fourier limit. Novelty is not established; full formal verification and peer review are outstanding. Mathematical derivations and draft generated with ChatGPT (OpenAI)."
