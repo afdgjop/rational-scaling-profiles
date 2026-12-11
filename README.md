@@ -87,6 +87,12 @@ The almost-everywhere convergence assertion is also covered by general work on d
 
 ## 4. Relation to prior work
 
+### Prior-art correction (11 December 2026)
+
+Todd Cochrane and J. C. Peral, *An Asymptotic Formula for a Trigonometric Sum of Vinogradov*, Journal of Number Theory **91** (2001), 1–19, [doi:10.1006/jnth.2001.2679](https://doi.org/10.1006/jnth.2001.2679), Section 8, equation (20), already relates the logarithmic series to the harmonically weighted absolute-sine series. On irrational points where the series converges, their normalization gives the same centered identity as Section 3 of this note (the logarithmic series differs by a factor of 4/pi). Accordingly, the centered identity is prior art, not a new result; Section 3 is retained as an expository L² proof and explicit tail bound. The general almost-everywhere convergence conclusion is also prior art. The absolute-sine averaging formula follows from the classical finite sine sum.
+
+The only priority question retained is whether the exact fixed-rational, fixed-displacement scaling statement and explicit finite-n bound in Theorem 1, or an equivalent or stronger theorem, have appeared previously. The derivation uses elementary residue-class Riemann sums, so absence of an identical published formula does not imply substantial mathematical novelty. No world-first claim is made.
+
 Stefan Steinerberger's paper [An amusing sequence of functions](https://arxiv.org/abs/1610.04090) proves eventual strict local minimality at reduced rational points and already employs periodic residue classes. The present statement concerns a fixed rescaled displacement and gives a finite-n error bound. The author's [open-problem list](https://faculty.washington.edu/steinerb/openproblems.pdf) invites a more precise description of the shape of these functions.
 
 A targeted public-literature search did not locate the identical quantitative scaling statement, but it did identify related work and general convergence theory. No exhaustive bibliographic or expert priority check has been conducted. See [NOVELTY.md](NOVELTY.md) for references and limitations. Corrections and earlier references are welcome through GitHub Issues.
